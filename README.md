@@ -89,6 +89,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Reaxys](https://www.elsevier.com/solutions/reaxys) – Comprehensive database for chemical reactions and synthesis.
 - [SciFinder](https://www.cas.org/solutions/scifinder) – Research discovery tool for chemical literature.
 - [RXN for Chemistry](https://rxn.res.ibm.com/) – AI-powered reaction prediction and synthesis planning.
+- [SPAGIR Lab](https://lab.spagir.com/en) – Free browser-based chemistry platform with PHREEQC aqueous equilibria, UNIFAC boiling, 2D/3D molecular editor (RDKit MMFF94, HOMO/LUMO orbitals), multi-step AI retrosynthesis, and a 1.7M+ compound database.
 
 ## Inorganic & Coordination Chemistry
 
